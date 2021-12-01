@@ -1,6 +1,3 @@
-* [SketchyBar](README/#sketchybar)
-   * [Features](README/#features)
-* [Table of Contents](#table-of-contents)
    * [Installation](Installation/#installation)
       * [Stable Version](Installation/#stable-version)
       * [Plugins and Fonts](Installation/#plugins-and-fonts)
